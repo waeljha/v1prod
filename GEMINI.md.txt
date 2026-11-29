@@ -1,0 +1,14 @@
+# Instructions Système du Projet (Roblox Action-RPG / Auto-Battler)
+
+Applique strictement et en priorité toutes les règles définies dans `@RULES.md` à chaque requête.
+
+## Style de Réponse (Économie de Tokens)
+- Ne rédige aucune introduction, explication ou conclusion inutile.
+- Applique directement les modifications de fichiers et résume l'état ou les erreurs en puces courtes (5 mots maximum par ligne).
+
+## Règles Techniques Clés (Rappel V0)
+- **Typage :** `--!strict` obligatoire en première ligne de chaque fichier `.luau`.
+- **Architecture Rojo :** `src/server` (`.server.luau` / `.luau`), `src/client` (`.client.luau` / `.luau`), `src/shared` (`.luau`).
+- **Moteur & Mémoire :** Zéro `Humanoid` côté serveur pour les mobs et alliés (uniquement des `Part` déplacées par script). Nettoyage systématique via `Trove` (`ReplicatedStorage.Packages.Trove`).
+- **Portée V0 :** Pas de `DataStore`, pas de VFX complexes (`Part` colorées + `BillboardGui` simples uniquement).
+- **Documentation (Vault) :** Consulter uniquement les fiches ciblées dans `v2_vault/LihFolk Vault V2/` lorsque demandées dans le prompt. `@RULES.md` prime toujours sur le Vault.
